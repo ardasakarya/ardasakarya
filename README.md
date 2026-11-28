@@ -27,15 +27,11 @@
 
 ### Hakkımda
 
-Bilgisayar Mühendisliği mezunuyum ve **[Monlig Studio](https://monlig.com)**'nun kurucusuyum. Mobil uygulama, web sitesi ve özel yazılım geliştiriyorum; ama işe her zaman **tasarımdan** başlıyorum.
+Bilgisayar Mühendisliği mezunuyum ve **[Monlig Studio](https://monlig.com)**'nun kurucularından biriyim Mobil uygulama, web sitesi ve özel yazılım geliştiriyorum; ama işe her zaman **tasarımdan** başlıyorum.
 
 Bir ekranın nasıl *hissettirdiği*, nasıl çalıştığı kadar önemli: akıcı geçişler, net hiyerarşi, gereksiz hiçbir şey.
 
-```text
-stüdyo   →  monlig.com
-yayında  →  NutriPix · Money Calendar
-yolda    →  GymGenius · Inkstep · Ritvia
-```
+
 
 </td>
 <td width="38%" align="center" valign="middle">
