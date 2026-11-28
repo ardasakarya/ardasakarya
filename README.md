@@ -1,55 +1,68 @@
-<!-- HEADER -->
+<!-- HEADER: ağdan sarkan maskot + Monlig logosu (assets/header.svg) -->
+<a href="https://monlig.com">
+  <img src="assets/header.svg" width="100%" alt="Ahmet Arda Sakarya — Monlig Studio" />
+</a>
+
 <p align="center">
   <a href="https://monlig.com">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Ahmet%20Arda%20Sakarya&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Kurucu%20%40%20Monlig%20Studio%20%E2%80%94%20Mobil%20%26%20Web%20Geli%C5%9Ftirici&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=900&color=D9C08F&center=true&vCenter=true&width=640&lines=Fikirleri+yay%C4%B1nda+olan+%C3%BCr%C3%BCnlere+d%C3%B6n%C3%BC%C5%9Ft%C3%BCr%C3%BCyorum.;Tasar%C4%B1m%C4%B1+ve+kodu+ayn%C4%B1+masada+d%C3%BC%C5%9F%C3%BCn%C3%BCyorum.;2+uygulama+ma%C4%9Fazada%2C+3%27%C3%BC+yolda.;8+canl%C4%B1+web+sitesi%2C+hepsi+%C3%B6l%C3%A7%C3%BCl%C3%BCyor.;S%C4%B1radaki+proje+seninki+olsun+%E2%86%92+monlig.com" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://monlig.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=600&lines=Fikirleri+yay%C4%B1nda+olan+%C3%BCr%C3%BCnlere+d%C3%B6n%C3%BC%C5%9Ft%C3%BCr%C3%BCyorum.;Tasar%C4%B1m%C4%B1+ve+kodu+ayn%C4%B1+masada+d%C3%BC%C5%9F%C3%BCn%C3%BCyorum.;Flutter+%C2%B7+Kotlin+%C2%B7+React+%C2%B7+Next.js+%C2%B7+Node.js;Yeni+bir+projen+mi+var%3F+monlig.com+%E2%86%92" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://monlig.com"><img src="https://img.shields.io/badge/monlig.com-Projeni%20Anlat-7C3AED?style=for-the-badge" /></a>
+  <a href="https://monlig.com"><img src="https://img.shields.io/badge/monlig.com-Projeni%20Anlat-D9C08F?style=for-the-badge&labelColor=0A0A18" /></a>
   &nbsp;
   <a href="https://www.linkedin.com/in/arda-sakarya-03281023a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   &nbsp;
-  <a href="mailto:info@monlig.com"><img src="https://img.shields.io/badge/E--posta-1f1f2e?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:info@monlig.com"><img src="https://img.shields.io/badge/info%40monlig.com-1C1736?style=for-the-badge&logo=gmail&logoColor=D9C08F" /></a>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=ardasakarya&label=ziyaret&color=D9C08F&style=for-the-badge&labelColor=0A0A18" />
 </p>
 
-<br/>
+<img src="assets/divider.svg" width="100%" />
 
-## Hakkımda
+<table>
+<tr>
+<td width="62%" valign="top">
+
+### Hakkımda
 
 Bilgisayar Mühendisliği mezunuyum ve **[Monlig Studio](https://monlig.com)**'nun kurucusuyum. Mobil uygulama, web sitesi ve özel yazılım geliştiriyorum; ama işe her zaman **tasarımdan** başlıyorum.
+
 Bir ekranın nasıl *hissettirdiği*, nasıl çalıştığı kadar önemli: akıcı geçişler, net hiyerarşi, gereksiz hiçbir şey.
 
 ```text
-stüdyo     →  monlig.com · web, mobil, e-ticaret, UI/UX, özel yazılım
-yayında    →  NutriPix (iOS + Android) · Money Calendar (Android)
-yolda      →  GymGenius · Inkstep · Ritvia
-araçlar    →  Flutter, Kotlin, React, Next.js, Node.js, Firebase, Figma
+stüdyo   →  monlig.com
+yayında  →  NutriPix · Money Calendar
+yolda    →  GymGenius · Inkstep · Ritvia
 ```
 
-<br/>
+</td>
+<td width="38%" align="center" valign="middle">
+  <a href="https://monlig.com"><img src="assets/monlig-logo.png" width="220" alt="Monlig Studio" /></a>
+  <br/>
+  <sub><b>Monlig Studio</b> · Mersin<br/>web · mobil · e-ticaret · UI/UX</sub>
+</td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" />
 
 ## Uygulamalar
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>NutriPix</h3>
-      <sub>Yayında · Beslenme · Flutter</sub>
+      <h3>NutriPix <sub><img src="https://img.shields.io/badge/yay%C4%B1nda-5BE49B?style=flat-square" /></sub></h3>
+      <sub>Beslenme · Flutter · Yapay zekâ</sub>
       <p>Öğününün fotoğrafını çek, yapay zekâ kalori ve makroları tahmin etsin. Su, kilo ve günlük öğün takibi, hedefe göre ilerleme özetleri ve kaydedilebilir tarifler.</p>
       <a href="https://apps.apple.com/tr/app/nutripix/id6807686003"><img src="https://img.shields.io/badge/App%20Store-000000?style=flat-square&logo=apple&logoColor=white" /></a>
       <a href="https://play.google.com/store/apps/details?id=com.nutritionai.nutrition_ai_app"><img src="https://img.shields.io/badge/Google%20Play-01875F?style=flat-square&logo=googleplay&logoColor=white" /></a>
-      <a href="https://apps.monlig.com/nutripix/"><img src="https://img.shields.io/badge/Tan%C4%B1t%C4%B1m%20Sitesi-302b63?style=flat-square" /></a>
+      <a href="https://apps.monlig.com/nutripix/"><img src="https://img.shields.io/badge/Tan%C4%B1t%C4%B1m%20Sitesi-D9C08F?style=flat-square&labelColor=0A0A18" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3>Money Calendar</h3>
-      <sub>Yayında · Kişisel finans · Flutter</sub>
+      <h3>Money Calendar <sub><img src="https://img.shields.io/badge/yay%C4%B1nda-5BE49B?style=flat-square" /></sub></h3>
+      <sub>Kişisel finans · Flutter</sub>
       <p>Gelir ve giderlerini takvim üzerinde gör; hangi gün ne kadar harcadığını ve ayın nasıl gittiğini tek bakışta takip et.</p>
       <a href="https://play.google.com/store/apps/details?id=com.hd.para_takvimi"><img src="https://img.shields.io/badge/Google%20Play-01875F?style=flat-square&logo=googleplay&logoColor=white" /></a>
       <img src="https://img.shields.io/badge/App%20Store-Yak%C4%B1nda-3f3f46?style=flat-square&logo=apple&logoColor=white" />
@@ -57,15 +70,15 @@ araçlar    →  Flutter, Kotlin, React, Next.js, Node.js, Firebase, Figma
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>GymGenius</h3>
-      <sub>Yakında · Fitness · Flutter</sub>
+      <h3>GymGenius <sub><img src="https://img.shields.io/badge/yak%C4%B1nda-D9C08F?style=flat-square" /></sub></h3>
+      <sub>Fitness · Flutter · Yapay zekâ</sub>
       <p>Yapay zekâ destekli fitness koçu: hedefine ve seviyene göre kişisel antrenman planları.</p>
       <img src="https://img.shields.io/badge/App%20Store-Yak%C4%B1nda-3f3f46?style=flat-square&logo=apple&logoColor=white" />
       <img src="https://img.shields.io/badge/Google%20Play-Yak%C4%B1nda-3f3f46?style=flat-square&logo=googleplay&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h3>Inkstep</h3>
-      <sub>Yakında · Yürüyüş & koşu · Flutter</sub>
+      <h3>Inkstep <sub><img src="https://img.shields.io/badge/yak%C4%B1nda-D9C08F?style=flat-square" /></sub></h3>
+      <sub>Yürüyüş & koşu · Flutter</sub>
       <p>Yürüyüş, koşu ve bisiklet kaydı; gittiğin yol haritada canlı çizilir. Harita odaklı, liquid glass arayüz, internet olmadan da çalışır.</p>
       <img src="https://img.shields.io/badge/App%20Store-Yak%C4%B1nda-3f3f46?style=flat-square&logo=apple&logoColor=white" />
       <img src="https://img.shields.io/badge/Google%20Play-Yak%C4%B1nda-3f3f46?style=flat-square&logo=googleplay&logoColor=white" />
@@ -73,22 +86,22 @@ araçlar    →  Flutter, Kotlin, React, Next.js, Node.js, Firebase, Figma
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Ritvia</h3>
-      <sub>Yakında · Alışkanlık takibi · Flutter</sub>
+      <h3>Ritvia <sub><img src="https://img.shields.io/badge/yak%C4%B1nda-D9C08F?style=flat-square" /></sub></h3>
+      <sub>Alışkanlık takibi · Flutter</sub>
       <p>Tek elle kullanılan, yumuşak tasarımlı alışkanlık takipçisi. Hesap yok, sunucu yok; tüm veriler cihazında kalır.</p>
       <img src="https://img.shields.io/badge/App%20Store-Yak%C4%B1nda-3f3f46?style=flat-square&logo=apple&logoColor=white" />
       <img src="https://img.shields.io/badge/Google%20Play-Yak%C4%B1nda-3f3f46?style=flat-square&logo=googleplay&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h3>Sıradaki senin uygulaman olabilir</h3>
+      <h3>Sıradaki senin uygulaman</h3>
       <sub>Monlig Studio</sub>
-      <p>Fikirden mağazaya kadar tasarım, geliştirme ve yayın süreci. Kapsamı birlikte netleştirip net fiyatlı teklif hazırlıyoruz.</p>
-      <a href="https://monlig.com/teklif-al/"><img src="https://img.shields.io/badge/Teklif%20Al%20%E2%86%92-7C3AED?style=flat-square" /></a>
+      <p>Fikirden mağazaya kadar tasarım, geliştirme ve yayın. Kapsamı birlikte netleştirip net fiyatlı teklif hazırlıyoruz.</p>
+      <a href="https://monlig.com/teklif-al/"><img src="https://img.shields.io/badge/Teklif%20Al%20%E2%86%92-D9C08F?style=flat-square&labelColor=0A0A18" /></a>
     </td>
   </tr>
 </table>
 
-<br/>
+<img src="assets/divider.svg" width="100%" />
 
 ## Yayındaki Web Siteleri
 
@@ -105,7 +118,21 @@ araçlar    →  Flutter, Kotlin, React, Next.js, Node.js, Firebase, Figma
 | [**Merada Yönetim**](https://meradayonetim.com/) | Site yönetimi | Kaydırdıkça ilerleyen tek sayfalık tanıtım |
 | [**NutriPix Web**](https://apps.monlig.com/nutripix/) | Mobil ürün | Açılış animasyonu, uygulama turu, mağazalara tek adım |
 
-<br/>
+<img src="assets/divider.svg" width="100%" />
+
+## Katkılarımı yiyen yılan
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ardasakarya/ardasakarya/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ardasakarya/ardasakarya/output/snake-light.svg" />
+    <img alt="Katkı grafiği yılan animasyonu" src="https://raw.githubusercontent.com/ardasakarya/ardasakarya/output/snake-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,react,nextjs,ts,tailwind,nodejs,firebase,mysql,figma,git&perline=12" />
+</p>
 
 <details>
 <summary><b>Eski çalışmalar ve açık kaynak repolar</b></summary>
@@ -117,32 +144,7 @@ araçlar    →  Flutter, Kotlin, React, Next.js, Node.js, Firebase, Figma
 
 <br/>
 
-## Kullandığım Araçlar
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,react,nextjs,ts,tailwind,nodejs,firebase,mysql,figma,git&perline=12" />
-</p>
-
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=ardasakarya&show_icons=false&hide_border=true&bg_color=00000000&title_color=A78BFA&text_color=9CA3AF&ring_color=A78BFA" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ardasakarya&layout=compact&hide_border=true&bg_color=00000000&title_color=A78BFA&text_color=9CA3AF" />
-</p>
-
-<br/>
-
-<!-- CTA -->
-<h3 align="center">Birlikte bir şey üretelim.</h3>
-<p align="center">
-  Bir uygulama fikrin, yenilenmesi gereken bir siten ya da özel bir yazılım ihtiyacın varsa<br/>
-  projeni <b>Monlig Studio</b>'ya anlat; kurucuyla doğrudan çalış, kod teslimde tamamen senin olsun.
-</p>
-<p align="center">
-  <a href="https://monlig.com"><img src="https://img.shields.io/badge/monlig.com%20%E2%86%92-7C3AED?style=for-the-badge" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/arda-sakarya-03281023a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</p>
-
-<!-- FOOTER -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%" />
-</p>
+<!-- FOOTER: CTA + maskot (assets/footer.svg) -->
+<a href="https://monlig.com">
+  <img src="assets/footer.svg" width="100%" alt="Birlikte bir şey üretelim — monlig.com" />
+</a>
