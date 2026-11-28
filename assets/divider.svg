@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 40" width="1200" height="40">
+<style>
+  .l { stroke:#D9C08F; stroke-width:1.4; stroke-dasharray:1200; stroke-dashoffset:1200; animation: d 2.4s ease-out forwards }
+  @keyframes d { to { stroke-dashoffset:0 } }
+  .s { fill:#D9C08F; transform-origin:600px 20px; animation: spin 6s linear infinite }
+  @keyframes spin { to { transform: rotate(360deg) } }
+</style>
+<path class="l" d="M0 20 Q300 34 570 20" fill="none"/>
+<path class="l" d="M1200 20 Q900 34 630 20" fill="none"/>
+<path class="s" d="M600 6 l3.6 10.4 10.4 3.6 -10.4 3.6 -3.6 10.4 -3.6 -10.4 -10.4 -3.6 10.4 -3.6z"/>
+</svg>
