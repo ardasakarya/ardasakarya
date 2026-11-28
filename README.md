@@ -1,4 +1,4 @@
-<!-- HEADER: ağdan sarkan maskot + Monlig logosu (assets/header.svg) -->
+
 <a href="https://monlig.com">
   <img src="assets/header.svg" width="100%" alt="Ahmet Arda Sakarya — Monlig Studio" />
 </a>
