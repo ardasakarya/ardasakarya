@@ -27,7 +27,7 @@
 
 ### Hakkımda
 
-Bilgisayar Mühendisliği mezunuyum ve **[Monlig Studio](https://monlig.com)**'nun kurucularından biriyim Mobil uygulama, web sitesi ve özel yazılım geliştiriyorum; ama işe her zaman **tasarımdan** başlıyorum.
+Bilgisayar Mühendisliği mezunuyum Mobil uygulama, web sitesi ve özel yazılım geliştiriyorum; ama işe her zaman **tasarımdan** başlıyorum.
 
 Bir ekranın nasıl *hissettirdiği*, nasıl çalıştığı kadar önemli: akıcı geçişler, net hiyerarşi, gereksiz hiçbir şey.
 
